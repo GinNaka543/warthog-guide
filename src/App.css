@@ -57,7 +57,7 @@
 
 /* Section */
 .section {
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
 }
 
 .section-header {
@@ -183,9 +183,13 @@
 
 .step-description {
   font-size: 0.95rem;
-  margin: 0 0 1rem 0;
+  margin: 0 0 0.75rem 0;
   color: #b0bec5;
   line-height: 1.5;
+}
+
+.step-content > .step-description:last-child {
+  margin-bottom: 0;
 }
 
 /* WiFi Box */
